@@ -6,10 +6,10 @@ import random
 
 def show_welcome():
     print("=" * 50)
-    print("🤖  ADEEBA AI ASSISTANT")
+    print("🤖  ADEEBA AI Chatbot")
     print("=" * 50)
-    print("Hello! Mera naam Adeeba Bot hai.")
-    print("Main Adeeba Fatima ne banaya hai.")
+    print("Hello! Mera naam AI Chatbot  hai.")
+    print("Mja AI Student Adeeba Fatima ne banaya hai.")
     print("Type 'help' for options | Type 'bye' to exit")
     print("=" * 50)
 
