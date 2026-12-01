@@ -1,4 +1,4 @@
-# Professional Chatbot by Adeeba Fatima
+# Chatbot by AI Student Adeeba Fatima
 # BS Artificial Intelligence - University of Layyah
 
 import datetime
